@@ -1,0 +1,502 @@
+[
+  {
+    "id": "EMAIL_001",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "KRPUS",
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": 980.0,
+    "cargo_cbm": 3.8,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_002",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "THBKK",
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 3.0,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_003",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FCA",
+    "origin_port_code": "CNSHA",
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": 260.0,
+    "cargo_cbm": 1.0,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_004",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "CNNSA",
+    "destination_port_code": "INMAA",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 470.0,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_005",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 1.1,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_006",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FCA",
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 1800.0,
+    "cargo_cbm": 3.8,
+    "is_dangerous": true
+  },
+  {
+    "id": "EMAIL_007",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 850.0,
+    "cargo_cbm": 1.9,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_008",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "TWKEL",
+    "destination_port_code": null,
+    "cargo_weight_kg": 580.0,
+    "cargo_cbm": 2.0,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_009",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 3.3,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_010",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "TRIZM",
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": 830.0,
+    "cargo_cbm": 2.0,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_011",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "JPUKB",
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 1.8,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_012",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "ITGOA",
+    "destination_port_code": "INNSA",
+    "cargo_weight_kg": 150.0,
+    "cargo_cbm": 2.4,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_013",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "TRAMR",
+    "destination_port_code": null,
+    "cargo_weight_kg": 600.0,
+    "cargo_cbm": 2.4,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_014",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 260.0,
+    "cargo_cbm": 1.2,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_015",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 750.0,
+    "cargo_cbm": 2.2,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_016",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "JPUKB",
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": 640.0,
+    "cargo_cbm": 2.3,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_017",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "CIF",
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 400.0,
+    "cargo_cbm": 1.1,
+    "is_dangerous": true
+  },
+  {
+    "id": "EMAIL_018",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 2.6,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_019",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": null,
+    "destination_port_code": "INWFD",
+    "cargo_weight_kg": 820.0,
+    "cargo_cbm": 3.5,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_020",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 1.1,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_021",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "CNSHA",
+    "destination_port_code": "INMAA",
+    "cargo_weight_kg": 550.0,
+    "cargo_cbm": 3.0,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_022",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "CIF",
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 650.0,
+    "cargo_cbm": 1.4,
+    "is_dangerous": true
+  },
+  {
+    "id": "EMAIL_023",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "KRPUS",
+    "destination_port_code": "THLCH",
+    "cargo_weight_kg": 260.0,
+    "cargo_cbm": 2.9,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_024",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "AEJEA",
+    "destination_port_code": "INMAA",
+    "cargo_weight_kg": null,
+    "cargo_cbm": null,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_025",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 320.0,
+    "cargo_cbm": 0.9,
+    "is_dangerous": true
+  },
+  {
+    "id": "EMAIL_026",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": null,
+    "cargo_cbm": null,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_027",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": null,
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": 850.0,
+    "cargo_cbm": 2.94,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_028",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "CNQIN",
+    "destination_port_code": null,
+    "cargo_weight_kg": null,
+    "cargo_cbm": 2.0,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_029",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 3.1,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_030",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FCA",
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 270.0,
+    "cargo_cbm": 0.8,
+    "is_dangerous": true
+  },
+  {
+    "id": "EMAIL_031",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 350.0,
+    "cargo_cbm": 0.9,
+    "is_dangerous": true
+  },
+  {
+    "id": "EMAIL_032",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "CNSHA",
+    "destination_port_code": "INMUN",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 3.9,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_033",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 1.8,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_034",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": null,
+    "destination_port_code": "INMAA",
+    "cargo_weight_kg": null,
+    "cargo_cbm": null,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_035",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "BDDAC",
+    "destination_port_code": "INMAA",
+    "cargo_weight_kg": null,
+    "cargo_cbm": null,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_036",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "JPYOK",
+    "destination_port_code": "INMAA",
+    "cargo_weight_kg": 200.0,
+    "cargo_cbm": 6.6,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_037",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "CNGZG",
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 5.0,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_038",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 260.0,
+    "cargo_cbm": 1.1,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_039",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 410.0,
+    "cargo_cbm": 1.0,
+    "is_dangerous": true
+  },
+  {
+    "id": "EMAIL_040",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "HKHKG",
+    "destination_port_code": "INMAA",
+    "cargo_weight_kg": 410.0,
+    "cargo_cbm": 1.3,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_041",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 700.0,
+    "cargo_cbm": 1.2,
+    "is_dangerous": true
+  },
+  {
+    "id": "EMAIL_042",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "KRPUS",
+    "destination_port_code": null,
+    "cargo_weight_kg": 420.0,
+    "cargo_cbm": 3.1,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_043",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": null,
+    "destination_port_code": null,
+    "cargo_weight_kg": 850.0,
+    "cargo_cbm": 2.3,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_044",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "CNSZX",
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 1.1,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_045",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "KRPUS",
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": 980.0,
+    "cargo_cbm": 4.1,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_046",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "MYPKG",
+    "destination_port_code": "INMAA",
+    "cargo_weight_kg": 650.0,
+    "cargo_cbm": 1.4,
+    "is_dangerous": true
+  },
+  {
+    "id": "EMAIL_047",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "KRPUS",
+    "destination_port_code": "MYPKG",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 1.2,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_048",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": "FOB",
+    "origin_port_code": "THLCH",
+    "destination_port_code": "KRPUS",
+    "cargo_weight_kg": 600.0,
+    "cargo_cbm": 1.5,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_049",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "TRAMR",
+    "destination_port_code": "INMAA",
+    "cargo_weight_kg": null,
+    "cargo_cbm": 2.54,
+    "is_dangerous": false
+  },
+  {
+    "id": "EMAIL_050",
+    "product_line": "pl_sea_import_lcl",
+    "incoterm": null,
+    "origin_port_code": "KRPUS",
+    "destination_port_code": null,
+    "cargo_weight_kg": null,
+    "cargo_cbm": 4.0,
+    "is_dangerous": false
+  }
+]
